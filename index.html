@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Awareness Portal</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.container{
+    width:80%;
+    margin:20px auto;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.card h2{
+    margin-bottom:10px;
+    color:#0d6efd;
+}
+
+button{
+    padding:10px 20px;
+    background:#198754;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#157347;
+}
+
+#tip{
+    margin-top:15px;
+    font-weight:bold;
+    color:red;
+}
+ </style>
+    
+</head>
+<body>
+
+    <header>
+        <h1>Cyber Security Awareness Portal</h1>
+        <p>Stay Safe Online</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>SIM Security</h2>
+            <p>Never share OTP and enable SIM lock.</p>
+        </div>
+
+        <div class="card">
+            <h2>Aadhaar Security</h2>
+            <p>Use Masked Aadhaar whenever possible.</p>
+        </div>
+
+        <div class="card">
+            <h2>UPI Security</h2>
+            <p>Never share your UPI PIN.</p>
+        </div>
+
+        <div class="card">
+            <h2>Random Security Tip</h2>
+
+            <button onclick="showTip()">
+                Show Tip
+            </button>
+
+            <p id="tip"></p>
+        </div>
+
+    </div>
+
+    <script> 
+const tips = [
+    "Never share OTP with anyone.",
+    "Enable Two-Factor Authentication.",
+    "Use strong passwords.",
+    "Avoid suspicious links.",
+    "Keep your phone updated.",
+    "Verify unknown callers."
+];
+
+function showTip(){
+
+    let randomIndex =
+    Math.floor(Math.random() * tips.length);
+
+    document.getElementById("tip").innerText =
+    tips[randomIndex];
+
+}
+</script>
+
+</body>
+</html>
